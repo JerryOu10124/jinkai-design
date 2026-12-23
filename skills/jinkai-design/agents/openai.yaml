@@ -1,0 +1,6 @@
+interface:
+  display_name: "金开新能设计风格"
+  short_description: "按照金开的设计风格制作或调整汇报、办公文档、业务系统与宣传物料"
+  default_prompt: "请用 $jinkai-design 按金开的设计风格处理当前项目，保留已有业务内容和指定模板。"
+policy:
+  allow_implicit_invocation: true

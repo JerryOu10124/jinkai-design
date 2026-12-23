@@ -1,0 +1,63 @@
+/* 金开新能 v1.0 · 在应用容器上标记 data-nyocor，夜间加 data-scheme="dark"。
+   变量限定在容器内，不修改现有组件。品牌色与界面用色分开。 */
+[data-nyocor] {
+  --ny-blue: #0093C7;
+  --ny-green: #00833E;
+  --ny-orange: #F39800;
+  --ny-navy: #172A88;
+  --ny-sky: #0097E0;
+  --ny-deep-orange: #EA5614;
+  --ny-leaf: #80BF26;
+  --ny-lime: #C4D82D;
+  --ny-gold: #BC9F71;
+  --ny-silver: #B5B5B6;
+  --ny-grad-blue: linear-gradient(110deg, var(--ny-navy) 0%, var(--ny-sky) 100%);
+  --ny-grad-green: linear-gradient(110deg, var(--ny-green) 0%, var(--ny-leaf) 77%, var(--ny-lime) 100%);
+  --ny-grad-orange: linear-gradient(110deg, var(--ny-deep-orange) 0%, var(--ny-orange) 100%);
+  --ny-font: "Source Han Sans SC", "思源黑体", "Noto Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+  --ny-numbers: "Arial", "Noto Sans SC", sans-serif;
+  --ny-radius: 6px;
+  --ny-label: 13px;
+  --ny-body: 15px;
+  --ny-section: 20px;
+  --ny-page: 32px;
+  --ny-metric: 44px;
+  --ny-space-4: 4px;
+  --ny-space-8: 8px;
+  --ny-space-12: 12px;
+  --ny-space-16: 16px;
+  --ny-space-24: 24px;
+  --ny-space-32: 32px;
+  --ny-space-48: 48px;
+  --ny-space-64: 64px;
+  --ny-canvas: #F5F8FA;
+  --ny-surface: #FFFFFF;
+  --ny-subtle: #EFF6FB;
+  --ny-title: #172A88;
+  --ny-ink: #182D40;
+  --ny-muted: #52677B;
+  --ny-line: #D5E1EA;
+  --ny-bar: #0093C7;
+  --ny-action: #006E98;
+  --ny-on-action: #FFFFFF;
+  --ny-hover: #005B80;
+  --ny-focus: #006E98;
+  --ny-positive: #00723B;
+  --ny-attention: #944400;
+}
+[data-nyocor][data-scheme="dark"] {
+  --ny-canvas: #071226;
+  --ny-surface: #0E1E36;
+  --ny-subtle: #142B46;
+  --ny-title: #F1F7FF;
+  --ny-ink: #E8F2FC;
+  --ny-muted: #A8BED4;
+  --ny-line: #2C465F;
+  --ny-bar: #52BDE3;
+  --ny-action: #77D5F7;
+  --ny-on-action: #071226;
+  --ny-hover: #A7E6FC;
+  --ny-focus: #77D5F7;
+  --ny-positive: #84DDB3;
+  --ny-attention: #FFBA61;
+}

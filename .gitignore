@@ -1,0 +1,19 @@
+# Only distribute the public skill and its documented assets.
+*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/skills/
+!/skills/jinkai-design/
+!/skills/jinkai-design/SKILL.md
+!/skills/jinkai-design/agents/
+!/skills/jinkai-design/agents/openai.yaml
+!/skills/jinkai-design/references/
+!/skills/jinkai-design/references/brand-guide.md
+!/skills/jinkai-design/assets/
+!/skills/jinkai-design/assets/nyocor-horizontal.png
+!/skills/jinkai-design/assets/nyocor-stacked.png
+!/skills/jinkai-design/assets/nyocor-stacked.pdf
+!/skills/jinkai-design/assets/nyocor.thmx
+!/skills/jinkai-design/assets/nyocor.css
+!/skills/jinkai-design/assets/tokens.json
