@@ -1,4 +1,4 @@
-/* 金开新能 v1.0 · 在应用容器上标记 data-nyocor，夜间加 data-scheme="dark"。
+/* 金开新能 v1.1 · 在应用容器上标记 data-nyocor，夜间加 data-scheme="dark"。
    变量限定在容器内，不修改现有组件。品牌色与界面用色分开。 */
 [data-nyocor] {
   --ny-blue: #0093C7;
@@ -60,4 +60,39 @@
   --ny-focus: #77D5F7;
   --ny-positive: #84DDB3;
   --ny-attention: #FFBA61;
+}
+
+/* 界面模式由页面任务决定。仅设置变量，数据区始终使用 --ny-surface。 */
+[data-nyocor][data-ny-mode] {
+  --ny-row: 48px;
+  --ny-control-surface: var(--ny-surface);
+  --ny-control-filter: none;
+  --ny-feedback-time: 160ms;
+  --ny-detail-time: 240ms;
+}
+[data-nyocor][data-ny-mode="compact"] { --ny-row: 44px; }
+@supports (backdrop-filter: blur(1px)) {
+  [data-nyocor]:is([data-ny-mode="B+"], [data-ny-mode="C+"], [data-ny-mode="C Pro"]) {
+    --ny-control-surface: rgb(255 255 255 / 70%);
+    --ny-control-filter: blur(12px);
+  }
+  [data-nyocor][data-scheme="dark"]:is([data-ny-mode="B+"], [data-ny-mode="C+"], [data-ny-mode="C Pro"]) {
+    --ny-control-surface: rgb(14 30 54 / 88%);
+  }
+}
+[data-nyocor][data-ny-mode][data-ny-solid] {
+  --ny-control-surface: var(--ny-surface);
+  --ny-control-filter: none;
+}
+@media (prefers-reduced-transparency: reduce), (forced-colors: active), print {
+  [data-nyocor][data-ny-mode] {
+    --ny-control-surface: var(--ny-surface) !important;
+    --ny-control-filter: none !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-nyocor][data-ny-mode] {
+    --ny-feedback-time: 0ms;
+    --ny-detail-time: 0ms;
+  }
 }
