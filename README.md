@@ -1,20 +1,27 @@
 # 金开新能设计风格 · jinkai-design
 
-**1.1 版**　让 Codex 按金开新能的品牌规范制作汇报、文档和数字产品。在同一套系统里，助手会根据每一页要完成的工作选择设计模式。
+**1.1 版 · 私有仓库**　让 Codex 按金开新能的品牌规范制作汇报、文档和数字产品。在同一套系统里，助手会根据每一页要完成的工作选择设计模式。
 
 [升级到 1.1](#升级到-11) · [首次安装](#首次安装) · [离线安装](#离线安装) · [使用示例](#使用示例) · [品牌应用指南](skills/jinkai-design/references/brand-guide.md)
+
+## 访问权限
+
+请登录已获得本仓库读取权限的 GitHub 账号，再打开 [v1.1 发布页](https://github.com/JerryOu10124/jinkai-design/releases/tag/v1.1)。如果显示 404，请核对当前账号和仓库访问权限。无需把账号凭据写入安装命令或提示词。
+
+本仓库已转为私有。原始 v1.1 归档内的说明按发布时的公开访问方式编写。安装与升级请以本页为准，技能文件本身保持一致。
 
 ## 升级到 1.1
 
 **已经安装 1.0 的用户**，如果改过本机的技能文件，请先把 `~/.agents/skills/jinkai-design` 复制到技能目录以外备份。升级会替换该技能的本地文件。不要把备份留在 `skills` 目录中，以免助手发现两份同名技能。
 
-在终端执行以下命令，重新安装此仓库的金开技能。它只针对当前用户的 Codex 全局安装，不批量升级其他技能。
+1. 登录 GitHub，下载 [jinkai-design-v1.1.zip](https://github.com/JerryOu10124/jinkai-design/releases/download/v1.1/jinkai-design-v1.1.zip) 并解压。进入同时包含 `README.md` 和 `skills` 文件夹的目录。
+2. 在这个目录打开终端，执行以下命令。它只更新当前用户的 Codex 金开技能。需要 npm 和 Node.js 22.20.0 或更高版本。不能访问 npm 时请用[离线安装](#离线安装)。
 
 ```sh
-npx --yes skills@1.12.2 add JerryOu10124/jinkai-design -g -a codex -y --no-telemetry
+npx --yes skills@1.12.2 add ./skills/jinkai-design -g -a codex -y --no-telemetry
 ```
 
-这条命令跟随仓库默认分支。需要固定使用 1.1 时，请下载 [v1.1 发布包](https://github.com/JerryOu10124/jinkai-design/releases/tag/v1.1)，按下方离线步骤安装。命令中的 `1.12.2` 是安装工具的版本。
+3. [确认安装结果](#确认安装结果)，再新开 Codex 会话。`1.12.2` 是安装工具版本，金开技能版本为 `1.1`。
 
 ### 这次升级带来什么
 
@@ -24,19 +31,13 @@ npx --yes skills@1.12.2 add JerryOu10124/jinkai-design -g -a codex -y --no-telem
 
 ## 首次安装
 
-准备 Git、npm 和 Node.js 22.20.0 或更高版本。用 `node --version`、`npm --version`、`git --version` 检查环境，确保能访问 npm 和 GitHub。
+按[升级到 1.1](#升级到-11)的三个步骤操作，首次安装无需备份。安装一次后，当前用户各个 Codex 项目均可使用。可用 `node --version` 和 `npm --version` 确认环境。
 
-在终端运行与升级相同的命令。安装一次后，当前用户的各个 Codex 项目都可以使用。
-
-```sh
-npx --yes skills@1.12.2 add JerryOu10124/jinkai-design -g -a codex -y --no-telemetry
-```
-
-安装工具为 [Vercel Labs 的 skills CLI](https://github.com/vercel-labs/skills)。如需安装给其他支持的助手，运行 `npx --yes skills@1.12.2 add JerryOu10124/jinkai-design`，按提示选择助手和安装范围。
+如果已通过授权的 Git 客户端把仓库克隆到本机，也可以在对应版本的仓库根目录运行同一条命令。安装工具为 [Vercel Labs 的 skills CLI](https://github.com/vercel-labs/skills)。
 
 ## 离线安装
 
-适用于换机、不能连接 GitHub 的电脑或需要固定版本的项目。先在可联网的电脑下载 [jinkai-design-v1.1.zip](https://github.com/JerryOu10124/jinkai-design/releases/download/v1.1/jinkai-design-v1.1.zip)，把压缩包带到目标电脑。以下步骤不需要 Node.js。
+适用于换机、不能连接 GitHub 的电脑或需要固定版本的项目。先在可联网的电脑登录有权限的 GitHub 账号，下载 [jinkai-design-v1.1.zip](https://github.com/JerryOu10124/jinkai-design/releases/download/v1.1/jinkai-design-v1.1.zip)，按授权范围把压缩包带到目标电脑。以下步骤不需要 Node.js。
 
 1. 解压后，进入含有本说明文件的仓库根目录，找到 `skills/jinkai-design`。确认文件夹内直接包含 `SKILL.md`、`agents`、`assets` 和 `references`。
 2. 打开用户技能目录。Windows 在资源管理器地址栏输入 `%USERPROFILE%\.agents\skills`，macOS 或 Linux 使用 `~/.agents/skills`。没有该目录时先创建。
@@ -109,4 +110,4 @@ Windows PowerShell 可直接读取安装版本。
 
 这份技能整理自金开新能项目设计标准 1.1，供项目应用参考。标志来自品牌宣传物料。未附公司原始手册、照片、字体文件、业务样稿或经营数据。印刷前请核对正式完稿和实物打样。
 
-任何人都可以下载安装。公开下载不代表获得金开新能商标、标志或品牌背书的使用授权。对外使用相关素材前，请确认适用的品牌规范与授权范围。
+仓库和安装包仅供获准人员按授权范围使用。取得仓库访问权限不代表获得金开新能商标、标志或品牌背书的使用授权。对外使用相关素材前，请确认适用的品牌规范与授权范围。
