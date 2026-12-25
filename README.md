@@ -1,64 +1,78 @@
 # 金开新能设计风格 · jinkai-design
 
-**1.1 版 · 私有仓库**　让 Codex 按金开新能的品牌规范制作汇报、文档和数字产品。在同一套系统里，助手会根据每一页要完成的工作选择设计模式。
+**技能包 1.2.0 · 设计规范 1.2**　只需分享 `jinkai-design.zip`。同事无需 GitHub 账号、命令行或指定模型。请只在获准的工具和工作空间内使用。
 
-[升级到 1.1](#升级到-11) · [首次安装](#首次安装) · [离线安装](#离线安装) · [使用示例](#使用示例) · [品牌应用指南](skills/jinkai-design/references/brand-guide.md)
+## 拿到文件后怎么用
 
-## 访问权限
+- **能读压缩包**　将 ZIP 和任务一起发给助手。可以直接说「请读压缩包里 jinkai-design/SKILL.md 和相关素材，按金开风格完成这次任务」。
+- **能读附件**　发 `金开设计.txt` 和任务。这个文件也在 ZIP 里，解压就能找到。
+- **只能聊天**　复制 `金开设计.txt` 开头到「简版结束」，再写下任务。开始新会话时，重新提供文字或附件。
+- **经常使用**　在技能管理页导入原始 `jinkai-design.zip` 并启用。只接受文件夹时，选择解压后直接含有 `SKILL.md` 的 `jinkai-design` 文件夹。只接受单个 `SKILL.md` 时，上传它即可使用核心规则。
 
-请登录已获得本仓库读取权限的 GitHub 账号，再打开 [v1.1 发布页](https://github.com/JerryOu10124/jinkai-design/releases/tag/v1.1)。如果显示 404，请核对当前账号和仓库访问权限。无需把账号凭据写入安装命令或提示词。
+需要标志或 PowerPoint 主题时，从 `assets` 按需另附助手读不到的文件。横标用 `nyocor-horizontal.png`，窄版用 `nyocor-stacked.png`，主题用 `nyocor.thmx`。无法插入原件时先留位并说明。对外使用须核实品牌授权，印刷时另核正式完稿。
 
-首次安装和从 1.0 升级使用同一个安装包。请在发布页的 Assets 中选择 `jinkai-design-v1.1.zip`。如果已经安装了 1.1，本次仅更新说明，无需重新安装。
+例如，提供规则和月报后，可以直接说
 
-## 升级到 1.1
+> 请按金开新能设计规范（jinkai-design），把我提供的月报整理成一页领导汇报。保留原数据、单位和指定母版，突出结论和关键数字。
 
-**已经安装 1.0 的用户**，如果改过本机的技能文件，请先把 `~/.agents/skills/jinkai-design` 复制到技能目录以外备份。升级会替换该技能的本地文件。不要把备份留在 `skills` 目录中，以免助手发现两份同名技能。
+## 常用助手
 
-1. 登录 GitHub，下载 [jinkai-design-v1.1.zip](https://github.com/JerryOu10124/jinkai-design/releases/download/v1.1/jinkai-design-v1.1.zip) 并解压。进入同时包含 `README.md` 和 `skills` 文件夹的目录。
-2. 在这个目录打开终端，执行以下命令。它只更新当前用户的 Codex 金开技能。需要 npm 和 Node.js 22.20.0 或更高版本。不能访问 npm 时请用[离线安装](#离线安装)。
+- **WorkBuddy**　打开「技能 → 添加技能 → 上传技能」，选择原始 ZIP，在本次任务使用的工作空间确认已启用。
+- **千问工作 / 千问办公（QwenWork）**
+  - 国内桌面版建议先解压，把完整的 `jinkai-design` 文件夹复制到 `~/.qwenworkcn/skills/`。也可通过「扩展 → 技能 → 安装技能」导入 `SKILL.md` 和辅助文件。如果选择器无法保留子目录，请用文件夹复制方式。
+  - 企业托管智能体请由有权限的人员在目标工作空间的「技能库 → 上传技能」选择原始 ZIP，再进入目标 Agent 的编辑页，在「技能 → 添加技能」中选中 `jinkai-design` 并保存。
+- **Claude 网页版或桌面版**　先确认账号允许使用技能、代码执行和文件创建。按侧栏显示的名称选择下列入口，上传原始 ZIP，再在技能列表中确认已启用 `jinkai-design`。
+  - 侧栏显示 Plugins 时，走「Plugins → Add → Upload plugin」。
+  - 侧栏显示 Customize 时，走「Customize → Skills → + → Create skill → Upload a skill」。
+- **Claude Code**　将完整文件夹放到项目的 `.claude/skills/` 或个人的 `~/.claude/skills/`。
+- **Antigravity**
+  - 桌面应用、命令行和 IDE 将完整文件夹放到项目的 `.agents/skills/` 或个人的 `~/.gemini/config/skills/`。
+  - 使用云端个人技能时，先解压 ZIP。在获准的账号中打开「Plugins → Skills → + Add Skill」。如果界面显示「Customizations → Skills」，从那里添加技能。上传直接包含 `SKILL.md` 的整个 `jinkai-design` 文件夹。当前包共 11 个文件，解压后小于 1 MiB。
+  - 在网页端或移动端用同一账号进入云端会话，输入 `/` 并选择 `jinkai-design`。云端也会载入已连接仓库中的 `.agents/skills/`。使用远程控制会话时，请在配对电脑上安装。
+- **Codex**　将完整文件夹放到项目的 `.agents/skills/` 或个人的 `~/.agents/skills/`。
+- **其他助手**　支持 Agent Skills 时按产品说明导入。只能读工作目录时，将文件夹放入获准目录，告诉助手「请读取 jinkai-design/SKILL.md 及相关附件，按金开风格完成本次任务」。没有技能入口时用文字版。
+
+`~` 代表个人用户目录，Windows 资源管理器中可用 `%USERPROFILE%`。复制后应看到 `技能目录/jinkai-design/SKILL.md`。同一助手能同时看到项目版和个人版时，只保留一份。手工升级前将旧文件夹移到技能目录外备份，回退时再换回。1.2 增补了前端间距、工作区布局和窄屏验收。沿用原有品牌色、标志、办公主题和界面模式。
+
+## 试一下
+
+新开会话，选中技能或附上文字版，发送下面这句话。
+
+> 请按金开设计规范，只回答个人工作台、生产监控、设备台账分别选什么模式，以及浅色界面小白字按钮的底色。不要改文件。
+
+预期依次为 **B+ 轻玻璃、B 标准、B 紧凑**，按钮底色为 **#006E98**。答对表示这组规则可用。需要核实安装来源时，另在技能列表或文件目录检查实际载入的版本。未提供文件或规则的普通聊天不会自动获得这套规范。
+
+也可以用下面的问题核对新版布局规则。
+
+> 生产监控页有四项指标。窗口宽 1440 px，常驻导航占 240 px。再打开一个占宽 240 px 的工具栏，前后各排几列，模式会变吗？
+
+工作区从 1200 px 变成 960 px，四项指标由一行四项变成两行、每行两项，继续用 B 标准。工具栏若只悬浮在内容之上，工作区宽度不变。
+
+## 文件和版本
+
+- 本仓库为私有仓库。经授权取得的成品 `jinkai-design.zip` 顶层只有一个 `jinkai-design` 文件夹。GitHub 的源码压缩包和[旧版 1.1 安装包](https://github.com/JerryOu10124/jinkai-design/releases/tag/v1.1)包含额外目录，不能当作该上传包。已有源码时请用 `skills/jinkai-design` 目录。
+- 技能包版本见 [SKILL.md](skills/jinkai-design/SKILL.md) 的 `metadata.version`。设计规范版本见 [tokens.json](skills/jinkai-design/assets/tokens.json) 的 `version`。升级不会改写既有项目或已复制的文件。
+- `agents/openai.yaml` 仅供相应客户端展示，核心规则由 `SKILL.md` 提供。是否支持自动触发、编辑文件、渲染预览，取决于助手和当前权限。助手不能读附件时，把简版粘贴到对话中。
+
+### 安装参考
+
+[Agent Skills 规范](https://agentskills.io/specification) · [WorkBuddy](https://wb.tencentbuddy.com/docs/workbuddy/From-Beginner-to-Expert-Guide/FAQ) · [千问办公](https://help.aliyun.com/zh/qwenwork/skills-3) · [千问托管智能体](https://help.aliyun.com/zh/qwenwork/cn-enterprise-managed-agent) · [千问技能包结构](https://docs.open.qwenwork.cn/zh/capabilities/skills) · [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) · [Claude Code](https://code.claude.com/docs/en/skills) · [Antigravity](https://antigravity.google/docs/skills/) · [Antigravity 云端个人技能](https://antigravity.google/docs/remote-agents/#rules-and-skills) · [Codex](https://learn.chatgpt.com/docs/build-skills)
+
+### 可选命令行安装
+
+以下示例从仓库根目录安装到当前用户的 Claude Code。安装到 Codex 或 Antigravity 时，把 `claude-code` 换成 `codex` 或 `antigravity`。仅此方式需要 npm、Node.js 22.20.0 及以上和 [skills CLI](https://github.com/vercel-labs/skills)。可先用 `node --version` 检查环境。安装前核对目标和现有同名技能的备份。
 
 ```sh
-npx --yes skills@1.12.2 add ./skills/jinkai-design -g -a codex -y --no-telemetry
+npx --yes skills@1.12.2 add ./skills/jinkai-design -g -a claude-code --copy -y --no-telemetry
 ```
 
-3. [确认安装结果](#确认安装结果)，再新开 Codex 会话。`1.12.2` 是安装工具版本，金开技能版本为 `1.1`。
+解压成品包后，在含 `jinkai-design` 文件夹的上一级运行时，将路径换成 `./jinkai-design`。Codex 仍支持用 `$jinkai-design` 显式指定，其余工具可从各自的技能列表选择。
 
-### 这次升级带来什么
+### 维护者打包
 
-- 1.0 的标志、色值、字体、办公模板及原有 CSS 变量保持不变。新增 B、B+ 等界面模式，支持按页面任务自动选择和手动指定。
-- 将 Apple 人机界面指南中的布局、反馈、动效和可访问性原则落实到场站详情、筛选返回、断流恢复等操作中。具体色值、尺寸与模式由金开项目定义。
-- 增加轻玻璃控件、实底回退和减少动效的样式变量。升级只影响后续调用，既有项目不会被自动重写。之前复制到项目内的 CSS 和 JSON 需要在项目中单独比对、按需更新。
+在仓库根目录用 Python 3.10 或更高版本运行 `python package_skill.py`。脚本从同一份技能、指南和 CSS 生成 `dist/jinkai-design.zip` 和 `dist/金开设计.txt`，无需第三方依赖。只分发获准的成品，不要将整个仓库打包。更新前先保留需要的旧版产物。
 
-## 首次安装
-
-按[升级到 1.1](#升级到-11)的三个步骤操作，首次安装无需备份。安装一次后，当前用户各个 Codex 项目均可使用。可用 `node --version` 和 `npm --version` 确认环境。
-
-如果已通过授权的 Git 客户端把仓库克隆到本机，也可以在对应版本的仓库根目录运行同一条命令。安装工具为 [Vercel Labs 的 skills CLI](https://github.com/vercel-labs/skills)。
-
-## 离线安装
-
-适用于换机、不能连接 GitHub 的电脑或需要固定版本的项目。先在可联网的电脑登录有权限的 GitHub 账号，下载 [jinkai-design-v1.1.zip](https://github.com/JerryOu10124/jinkai-design/releases/download/v1.1/jinkai-design-v1.1.zip)，按授权范围把压缩包带到目标电脑。以下步骤不需要 Node.js。
-
-1. 解压后，进入含有本说明文件的仓库根目录，找到 `skills/jinkai-design`。确认文件夹内直接包含 `SKILL.md`、`agents`、`assets` 和 `references`。
-2. 打开用户技能目录。Windows 在资源管理器地址栏输入 `%USERPROFILE%\.agents\skills`，macOS 或 Linux 使用 `~/.agents/skills`。没有该目录时先创建。
-3. 若已有同名技能，先将旧文件夹完整移到技能目录之外留作备份。把第 1 步中的 `jinkai-design` 文件夹复制到用户技能目录。确认路径为 `~/.agents/skills/jinkai-design/SKILL.md`，中间没有多套一层仓库目录。
-4. 按下面的步骤检查版本。需要回退时，把新文件夹移出技能目录，放回原备份，再开新会话。
-
-## 确认安装结果
-
-Windows PowerShell 可直接读取安装版本。
-
-```powershell
-(Get-Content -LiteralPath "$HOME\.agents\skills\jinkai-design\assets\tokens.json" -Raw -Encoding UTF8 | ConvertFrom-Json).version
-```
-
-固定安装本版时应显示 `1.1`。其他系统也可直接打开上述 `tokens.json`，查看顶层 `version` 字段。
-
-**新开一个 Codex 会话**，输入下面这句话即可检查模式选择，不需要修改项目文件。
-
-> $jinkai-design 请只说明个人工作台、生产监控、设备台账分别采用什么设计模式，暂不改文件。
-
-预期依次得到 **B+ 轻玻璃、B 标准、B 紧凑**。如果仍然读到旧版，检查项目内是否还有同名技能，并核对实际读取的 `SKILL.md` 路径。若自然语言没有触发，可在提示词开头加上 `$jinkai-design`。
+同一目录一次只允许一个打包进程写入。若目标只读、被占用或另一次打包尚未结束，请等文件恢复可写，再运行原命令。若提示恢复受阻，请保留仓库里的 `.jinkai-design.pending` 目录。关闭占用程序后重试，脚本会先恢复上次的文件并核对内容。只在命令成功后分发 `dist` 里的两个文件。运行 `python -B -m unittest test_package_skill` 可在临时目录验证打包、错误恢复和重试。
 
 ## 使用示例
 
@@ -99,6 +113,8 @@ Windows PowerShell 可直接读取安装版本。
 
 按[界面模式与交互验收](skills/jinkai-design/references/brand-guide.md#按页面任务选择界面模式)中的 CSS 示例把变量接入实际组件，核对明暗、窄屏、减少动效和减少透明度。
 
+1.2 的[前端布局与间距](skills/jinkai-design/references/brand-guide.md#前端布局与间距)给出排栏表、业务示例和可复制的 HTML 与 CSS。工作区设置 `container: ny-work / inline-size`，在带 `data-ny-grid` 的直接子层读取布局变量。未接入示例的旧页面保持原布局。使用其他组件库时，可按 `ui.layout` 对照现有栅格。
+
 ## 包内内容
 
 - [技能说明](skills/jinkai-design/SKILL.md)与[品牌应用指南](skills/jinkai-design/references/brand-guide.md)包含标志净空、配色、字号、图表、排版与交付检查。
@@ -108,6 +124,6 @@ Windows PowerShell 可直接读取安装版本。
 
 ## 使用范围
 
-这份技能整理自金开新能项目设计标准 1.1，供项目应用参考。标志来自品牌宣传物料。未附公司原始手册、照片、字体文件、业务样稿或经营数据。印刷前请核对正式完稿和实物打样。
+这份技能整理自金开新能项目设计标准 1.2，供项目应用参考。标志来自品牌宣传物料。未附公司原始手册、照片、字体文件、业务样稿或经营数据。印刷前请核对正式完稿和实物打样。
 
 仓库和安装包仅供获准人员按授权范围使用。取得仓库访问权限不代表获得金开新能商标、标志或品牌背书的使用授权。对外使用相关素材前，请确认适用的品牌规范与授权范围。

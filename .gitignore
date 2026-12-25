@@ -1,8 +1,10 @@
-# Only distribute the public skill and its documented assets.
+# Only track the skill, its documented assets and the local packaging tool.
 *
 !/.gitattributes
 !/.gitignore
 !/README.md
+!/package_skill.py
+!/test_package_skill.py
 !/skills/
 !/skills/jinkai-design/
 !/skills/jinkai-design/SKILL.md

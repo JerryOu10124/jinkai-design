@@ -1,4 +1,4 @@
-/* 金开新能 v1.1 · 在应用容器上标记 data-nyocor，夜间加 data-scheme="dark"。
+/* 金开新能 v1.2 · 在应用容器上标记 data-nyocor，夜间加 data-scheme="dark"。
    变量限定在容器内，不修改现有组件。品牌色与界面用色分开。 */
 [data-nyocor] {
   --ny-blue: #0093C7;
@@ -30,6 +30,11 @@
   --ny-space-32: 32px;
   --ny-space-48: 48px;
   --ny-space-64: 64px;
+  --ny-unit-gap: var(--ny-space-4);
+  --ny-item-gap: var(--ny-space-8);
+  --ny-panel-pad: var(--ny-space-16);
+  --ny-section-gap: var(--ny-space-24);
+  --ny-target-min: 44px;
   --ny-canvas: #F5F8FA;
   --ny-surface: #FFFFFF;
   --ny-subtle: #EFF6FB;
@@ -70,7 +75,40 @@
   --ny-feedback-time: 160ms;
   --ny-detail-time: 240ms;
 }
-[data-nyocor][data-ny-mode="compact"] { --ny-row: 44px; }
+[data-nyocor][data-ny-mode="compact"] {
+  --ny-row: 44px;
+  --ny-panel-pad: var(--ny-space-12);
+  --ny-section-gap: var(--ny-space-16);
+}
+
+/* 可选布局。项目在工作区设置 container: ny-work / inline-size，
+   在其直接子层 data-ny-grid 使用变量。仅提供参数，默认单列，旧页无需改动。 */
+[data-nyocor] > [data-ny-grid] {
+  --ny-columns: 4;
+  --ny-page-inset: var(--ny-space-16);
+  --ny-gutter: var(--ny-space-12);
+  --ny-metric-span: 4;
+  --ny-main-span: 4;
+  --ny-side-span: 4;
+}
+@container ny-work (min-width: 640px) {
+  [data-nyocor] > [data-ny-grid] {
+    --ny-columns: 8;
+    --ny-page-inset: var(--ny-space-24);
+    --ny-gutter: var(--ny-space-16);
+    --ny-main-span: 8;
+    --ny-side-span: 8;
+  }
+}
+@container ny-work (min-width: 1024px) {
+  [data-nyocor] > [data-ny-grid] {
+    --ny-columns: 24;
+    --ny-metric-span: 6;
+    --ny-main-span: 16;
+    --ny-side-span: 8;
+  }
+}
+
 @supports (backdrop-filter: blur(1px)) {
   [data-nyocor]:is([data-ny-mode="B+"], [data-ny-mode="C+"], [data-ny-mode="C Pro"]) {
     --ny-control-surface: rgb(255 255 255 / 70%);
